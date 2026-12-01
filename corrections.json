@@ -272,8 +272,8 @@
     "AgencyCode": "KF"
   },
   "000082": {
-    "CustomerJobCode": "TK128",
-    "AgencyCode": "ARF"
+    "CustomerJobCode": "TM012",
+    "AgencyCode": "KF"
   },
   "000725": {
     "CustomerJobCode": "TK128",
@@ -705,7 +705,7 @@
   },
   "000786": {
     "CustomerJobCode": "TK128",
-    "AgencyCode": "ARF"
+    "AgencyCode": "437"
   },
   "000161": {
     "CustomerJobCode": "TO277",
