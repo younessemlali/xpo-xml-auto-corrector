@@ -1118,5 +1118,13 @@
   "000828": {
     "CustomerJobCode": "TK128",
     "AgencyCode": "ARF"
+  },
+  "003934": {
+    "CustomerJobCode": "TK128",
+    "AgencyCode": "N51"
+  },
+  "AN": {
+    "CustomerJobCode": "TK128",
+    "AgencyCode": null
   }
 }
